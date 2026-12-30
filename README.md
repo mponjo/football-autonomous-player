@@ -1,4 +1,8 @@
-# eFootball Autonomous Player
+# Football Autonomous Player
+
+> [!IMPORTANT]
+> **NB: the game pictures are not included. Read this before you download.**
+> The bot recognises buttons and words by comparing them with pictures of the game. Those pictures belong to KONAMI, so they are not published here. **After a download, the bot cannot play a match** until you create your own pictures on your own phone. You can still read the code and run the tests listed in [How to Run](#how-to-run).
 
 An experimental agent that watches a football game on an Android phone, makes its own decisions and controls the game by touch, for research in real-time computer vision and decision making.
 
@@ -81,8 +85,8 @@ Empty folders such as `LOGS/` and `TRAINING_LIBRARY/` are filled on your own com
 ## Installation Instructions
 
 ```powershell
-git clone https://github.com/mponjo/efootball-autonomous-player.git
-cd efootball-autonomous-player
+git clone https://github.com/mponjo/football-autonomous-player.git
+cd football-autonomous-player
 .\START.bat
 ```
 
