@@ -1,0 +1,16 @@
+{
+  "id": "note20_ultra",
+  "name": "Samsung Galaxy Note20 Ultra",
+  "models": [
+    "SM-N985",
+    "SM-N986"
+  ],
+  "model": null,
+  "serial": null,
+  "screen_landscape": [
+    2316,
+    1080
+  ],
+  "game_package": "jp.konami.pesam",
+  "tool_paths": {}
+}

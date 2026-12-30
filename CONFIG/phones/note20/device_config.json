@@ -1,0 +1,12 @@
+{
+  "id": "note20",
+  "name": "Samsung Galaxy Note20",
+  "models": [
+    "SM-N980",
+    "SM-N981"
+  ],
+  "model": null,
+  "serial": null,
+  "game_package": "jp.konami.pesam",
+  "tool_paths": {}
+}

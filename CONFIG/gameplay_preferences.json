@@ -1,0 +1,10 @@
+{
+  "allowed_matches": "Offline matches against the AI (COM) only",
+  "online_matches_allowed": false,
+  "purchases_allowed": false,
+  "formation": "4-2-1-3",
+  "team_playstyle": "Quick Counter",
+  "starting_style": "balanced",
+  "when_leading_late": "protect_lead",
+  "when_losing_late": "chase_goal"
+}

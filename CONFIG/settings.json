@@ -1,0 +1,7 @@
+{
+  "claude_model": "",
+  "claude_effort": "low",
+  "authorization_hours": 3,
+  "video": { "max_size": 1280, "max_fps": 30, "bit_rate": 6000000 },
+  "minimum_battery_percent": 15
+}

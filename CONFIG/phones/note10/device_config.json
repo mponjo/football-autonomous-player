@@ -1,0 +1,12 @@
+{
+  "id": "note10",
+  "name": "Samsung Galaxy Note10",
+  "models": [
+    "SM-N970",
+    "SM-N971"
+  ],
+  "model": null,
+  "serial": null,
+  "game_package": "jp.konami.pesam",
+  "tool_paths": {}
+}

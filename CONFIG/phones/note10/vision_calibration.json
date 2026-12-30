@@ -1,0 +1,10 @@
+{
+  "note": "Colours are Lab values sampled from the real match. Kits change, so Claude samples them again each match.",
+  "my_kit": [],
+  "opponent_kit": [],
+  "marker": [],
+  "radar_ball": [],
+  "radar_box": null,
+  "ignore_boxes": [],
+  "tolerance": 22
+}

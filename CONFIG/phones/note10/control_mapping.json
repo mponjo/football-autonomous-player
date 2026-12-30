@@ -1,0 +1,16 @@
+{
+  "verified": false,
+  "verified_on": null,
+  "control_type": null,
+  "note": "Positions are fractions of the landscape screen (0..1). They stay null until Claude has read them from the real match screen.",
+  "controls": {
+    "joystick": null,
+    "pass": null,
+    "through": null,
+    "shoot": null,
+    "dash": null,
+    "pressure": null,
+    "switch": null,
+    "match_up": null
+  }
+}

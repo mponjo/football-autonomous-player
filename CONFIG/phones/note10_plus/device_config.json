@@ -1,0 +1,12 @@
+{
+  "id": "note10_plus",
+  "name": "Samsung Galaxy Note10+",
+  "models": [
+    "SM-N975",
+    "SM-N976"
+  ],
+  "model": null,
+  "serial": null,
+  "game_package": "jp.konami.pesam",
+  "tool_paths": {}
+}
